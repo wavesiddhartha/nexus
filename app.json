@@ -1,0 +1,72 @@
+{
+  "expo": {
+    "name": "NEXUS",
+    "slug": "nexus",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#7C3AED"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.nexus.p2p",
+      "buildNumber": "1",
+      "infoPlist": {
+        "NSCameraUsageDescription": "NEXUS uses the camera to scan QR codes to add contacts.",
+        "NSMicrophoneUsageDescription": "NEXUS uses the microphone for end-to-end encrypted voice and video calls.",
+        "NSBluetoothAlwaysUsageDescription": "NEXUS uses Bluetooth to discover nearby NEXUS users.",
+        "NSLocalNetworkUsageDescription": "NEXUS uses the local network to discover nearby peers via mDNS.",
+        "NSContactsUsageDescription": "NEXUS does not access your contacts — all contacts are stored locally.",
+        "NSBonjourServices": [
+          "_nexus._tcp"
+        ]
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#7C3AED"
+      },
+      "package": "app.nexus.p2p",
+      "versionCode": 1,
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.BLUETOOTH",
+        "android.permission.BLUETOOTH_ADMIN",
+        "android.permission.BLUETOOTH_SCAN",
+        "android.permission.BLUETOOTH_ADVERTISE",
+        "android.permission.BLUETOOTH_CONNECT",
+        "android.permission.ACCESS_NETWORK_STATE",
+        "android.permission.ACCESS_WIFI_STATE",
+        "android.permission.CHANGE_NETWORK_STATE",
+        "android.permission.INTERNET",
+        "android.permission.VIBRATE"
+      ]
+    },
+    "plugins": [
+      "react-native-vision-camera",
+      [
+        "expo-notifications",
+        {
+          "sounds": [
+            "./assets/notification.wav"
+          ]
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "d1f7ec15-5dd6-4000-8773-4fd164de5240"
+      }
+    },
+    "owner": "adisahaniqe101"
+  }
+}
